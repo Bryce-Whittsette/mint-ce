@@ -12,7 +12,7 @@ Install the [CE C/C++ Toolchain](https://ce-programming.github.io/toolchain/) an
 make
 ```
 
-The result is `bin/MINTCE.8xp`. GraphX and KeypadC come from the toolchain; the repository does not vendor the toolchain or its dependencies. The release copy also includes the rebuilt program under `release/`.
+The result is `bin/MINTCE.8xp`. GraphX and KeypadC come from the toolchain; the repository does not vendor the toolchain or its dependencies. For a transfer without compiling, use the checked-in [MINTCE.8xp](release/MINTCE.8xp). Use the copy in `bin/` when testing changes you just built.
 
 Transfer the program using TI Connect CE. Your calculator must support running native CE programs; the launch procedure depends on its OS version and installed launcher. This release was compiled locally but has not been run on a physical calculator during the release review.
 
